@@ -7,6 +7,7 @@ I ship production AI products end to end. Frontend, backend, LLM orchestration, 
 > Think - Create - Ship - Learn - Improve
 
 ## Projects
+- [Pill Toaster](https://toast.nabinkhair.com.np/) - An opinionated toast that does one thing well. 
 - [Tallwatch](https://tallwatch.com/) - Downtime monitoring service
 - [Nepali Calendar](https://calendar.nabinkhair.com.np/) - macOS application for previewing Nepali Patro on menu bar
 - [Skills](https://skills.nabinkhair.com.np/) - reusable patterns i use as a product engineer, packaged as installable agent skills
