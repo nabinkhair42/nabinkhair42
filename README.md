@@ -28,14 +28,6 @@ I ship production AI products end to end. Frontend, backend, LLM orchestration, 
 - [Nepali Educate](https://www.nepalieducate.com/) – education portal for Nepali students 
 
 
-## GitHub Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/nabinkhair42)
-
-
-## What I'm Doing
-**Forward Deployed Engineer, Mersel AI (Remote)**  
-Architected and delivered end-to-end AI systems, integrating language models into real features with structured execution and observability. Owned deployments, debugging live issues, and performance improvements.
 
 
 
