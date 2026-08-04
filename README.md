@@ -16,6 +16,7 @@ I ship production AI products end to end. Frontend, backend, LLM orchestration, 
 - [Structural Grid Skill](https://github.com/nabinkhair42/structural-grid-skill) – design system prompt skill for AI coding agents  
 - [Assets Man](https://github.com/nabinkhair42/assets-man) – self‑hosted Google Drive alternative
 - [GitRank](https://git-rank-black.vercel.app) - view your global and regional github rank based on you contributions and followers
+- [Pocket Due](https://github.com/nabinkhair42/pocket-due/releases/tag/Release) - Personal payment tracker for debts owed
 - [Pest.js](https://pestjs.vercel.app/) – Express 5 + TypeScript project generator  
 - [Better Form](https://better-form.nabinkhair.com.np) – dynamic form builder for React/Next.js  
 - [Fastly](https://fastly.nabinkhair.com.np/) – production‑ready SaaS starter kit  
