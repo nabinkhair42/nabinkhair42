@@ -33,8 +33,10 @@ I ship production AI products end to end. Frontend, backend, LLM orchestration, 
 
 
 ## Latest Blog Posts
-
+- [Loop Engineering](https://nabinkhair.com.np/blog/introduction-to-loop-engineering)
 - [How to Kill a Process Running on a Port](https://nabinkhair.com.np/blog/kill-port-process)
+- [Agent Skills](https://nabinkhair.com.np/blog/agent-skills)
+- [Knowledge Discovery in Database](https://nabinkhair.com.np/blog/knowledge-discovery-in-database)
 - [Context Engineering for Agents](https://nabinkhair.com.np/blog/context-engineering-for-agents)
 - [What is LLM Distillation Attack](https://nabinkhair.com.np/blog/what-is-llm-distillation-attack)  
 - [Bypass Vercel Deploy Restriction](https://nabinkhair.com.np/blog/bypass-vercel-deploy-restriction)  
