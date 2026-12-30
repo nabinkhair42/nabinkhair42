@@ -7,6 +7,7 @@ I ship production AI products end to end. Frontend, backend, LLM orchestration, 
 > Think - Create - Ship - Learn - Improve
 
 ## Projects
+- [Agent Mind](https://am.hitchai.chat/) - See the coding agent sessions of all your computers, and which one is waiting for you.
 - [Hitch AI](https://hitchai.chat/) - An agent harness for AIs with plugins that you already use.
 - [Tallwatch](https://tallwatch.com/) - Downtime monitoring service
 - [GitChat](https://git.nabinkhair.com.np) – AI assistant for GitHub workflows  
